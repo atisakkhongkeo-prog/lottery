@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ຫວຍອອນລາຍ ແຊັດທາງ WhatsApp</title>
+<style>
+  body {
+    font-family: 'Noto Sans Lao', sans-serif;
+    background: linear-gradient(135deg, #f9fafb, #e6f5ef);
+    text-align: center;
+    padding: 60px 20px;
+    color: #222;
+  }
+  .card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: inline-block;
+    padding: 40px 30px;
+    max-width: 420px;
+  }
+  h1 {
+    color: #047857;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+  p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
+  a.btn {
+    background: #25d366;
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: 0.2s;
+  }
+  a.btn:hover {
+    background: #1ebe57;
+  }
+  footer {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    color: #777;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>ຫວຍອອນລາຍ ຈ່າຍໄວ ແມ່ນໃຈໄດ້ 💰</h1>
+    <p>ສະບາຍດີ 👋 ຢາກຊື້ຫວຍ ຫຼື ຖາມເພີ່ມເຕີມ?<br>ກົດປຸ່ມຂ້າງລຸ່ມເລີຍ!</p>
+    <a class="btn" href="https://wa.me/8562097175200?text=%E0%BA%AA%E0%BA%B0%E0%BA%9A%E0%BA%B2%E0%BA%A2%E0%BA%94%E0%BA%B5%20%E0%BA%82%E0%BA%AD%E0%BA%AA%E0%BA%99%E0%BA%88%E0%BA%B2%E0%BA%81%E0%BA%8A%E0%BA%B7%E0%BA%AB%E0%BA%A7%E0%BA%A2%E0%BA%AD%E0%BA%AD%E0%BA%99%E0%BA%A5%E0%BA%B2%E0%BA%A2">
+      💬 ແຊັດທາງ WhatsApp
+    </a>
+    <footer>© 2025 HuayOnline | ບໍ່ຮັບຜິດຊອບການພົບເຫັນຂໍ້ຜິດພາດ</footer>
+  </div>
+</body>
+</html>
